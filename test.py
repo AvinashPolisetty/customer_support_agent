@@ -1,4 +1,5 @@
-from app.config import settings
+from app.db import init
+from app.services.llm import respond
 
-
-print(settings.aws_region)
+response = respond("you are helpful assistant","who is elon musk")
+print(response)
